@@ -1,0 +1,365 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+}
+.top-bar {
+    height: 40px;
+    width: auto;
+    background-color: #000000;
+    text-align: center;
+    padding: 15px;
+    font-size: 2vh;
+    letter-spacing: 1px;
+    font-weight: 600;
+    color:#70daf8;
+}
+.logo img {
+    background: transparent !important;
+    border: none !important; 
+    display: block;
+}
+.navbar .nav-links{
+    height: 50px;
+    width: 100%; 
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+   background-color: rgba(0, 0, 0, 0.3);
+    border-bottom: none; 
+    position: absolute; 
+    top: auto;
+    left: 0;
+    z-index: 1000;
+    list-style: none;
+    padding-left: 40px;
+}
+.navbar .nav-links:hover{
+    cursor: pointer;
+background-color: #70daf8;
+color: white;
+}
+.nav-links li {
+    margin: 0 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 4vh;
+    font-weight: 500;
+}
+header :hover {
+    text-decoration: none;
+    color: #000000;
+    font-size: 4vh;
+    font-weight: 500;
+    background-color: #70daf8;
+}
+.hero {
+    position: relative;
+    height: 96vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    filter: brightness(0.9);
+}
+
+.hero-content {
+    padding-top: 450px;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+      font-family: "Oswald", sans-serif;
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+.btn-main {
+    cursor: pointer;
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: white;
+    color: black;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 5px;
+}
+.btn-main:hover{
+    cursor: pointer;
+    background-color: #000;
+    color: #ffffff;
+}
+.products-container {
+    padding: 60px 5%;
+    text-align: center;
+    background-color: #70daf8;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 40px;
+    color: #000000;
+    font-size: 5vh;
+    align-items: center;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.product-card {
+    border: 1px solid #f0f0f0;
+    padding: 20px;
+    transition: 0.3s;
+    position: relative;
+}
+
+.product-card:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+.logo{
+    cursor: pointer;
+}
+.product-card img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.price {
+    color: #8b5e3c; 
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.btn-add {
+    cursor: pointer;
+    width: 100%;
+    padding: 10px;
+    background: #ffffff;
+    color: #333;
+    border: none;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+}
+.btn-add:hover{
+    cursor: pointer;
+    background-color: #333;
+    color: #ffffff;
+}
+
+
+
+.hero_nosotros{
+    position: relative;
+    height: 85vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+h1.text_banner {
+     font-family: 'Playfair Display', serif;
+    font-size: 5vh;  
+    text-transform: uppercase; 
+    color: white; 
+    text-align: center;
+    margin: 0;
+    padding-bottom: 450px;
+}
+.titulos_nosotros{
+          font-family: "Oswald", sans-serif;
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+.hero_historia{
+    background-color: #70daf8;
+}
+.Nuestra_historia{
+    background-color: #70daf8;
+    padding-top: 30px;
+    text-align: center;
+     font-family: 'Playfair Display', serif;
+    margin-bottom: 40px;
+    color: #000000;
+    font-size: 4vh;
+}
+.Imagen_banner_nosotros{
+position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    filter: brightness(0.4);
+}
+.btn-toggle {
+    background-color: #000;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    cursor: pointer;
+    font-family: 'Oswald', sans-serif;
+    font-size: 18px;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+.btn-toggle:hover {
+    background-color: #70daf8;
+    color: #000;
+}
+.contenido-oculto {
+    display: none; 
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+    border-left: 4px solid #70daf8;
+    margin-bottom: 20px;
+}
+.contenido-oculto.mostrar {
+    display: block;
+    animation: fadeIn 0.5s; 
+}
+.btn-main-nosotros{
+    font-size: 3VH;
+    cursor: pointer;
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: white;
+    color: black;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 5px;
+}
+.btn-main-nosotros:hover{
+    cursor: pointer;
+    background-color: #000;
+    color: #ffffff;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+ 
+
+
+.contacto-seccion {
+    background-color: #f9f9f9; 
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+}
+
+.contacto-wrapper {
+    background-color: #ffffff; 
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 500px;
+}
+
+
+.contacto-titulo {
+    font-family: 'Playfair Display', serif; 
+    font-size: 2rem;
+    color: #111111;
+    margin-bottom: 25px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #333333;
+    display: block;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 4px;
+    background-color: #fafafa;
+    transition: all 0.3s ease;
+    box-sizing: border-box; 
+}
+
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #000000; 
+    background-color: #ffffff;
+    outline: none;
+}
+
+.btn-contacto {
+    width: 100%;
+    padding: 14px;
+    background-color: #111111; 
+    color: #ffffff; 
+    border: none;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    margin-top: 10px;
+}
+
+
+.btn-contacto:hover {
+    background-color: #ff5722; 
+    box-shadow: 0 4px 12px rgba(255, 87, 34, 0.3);
+}
+
+
+.alerta-exito {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 12px;
+    border-radius: 4px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem;
+}
